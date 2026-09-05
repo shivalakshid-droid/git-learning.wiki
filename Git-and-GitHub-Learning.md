@@ -1,14 +1,12 @@
-#Git and GitHub Learning
-
 Welcome to my git-learning wiki!
 
-##About This Repository
+#About This Repository
 
 This repository is my practice space for learning Git and GitHub 
 
 ## Topics I Have Practiced
 
--Git basics
+Git basics
 -Git branches and merging
 -Merge conflicts
 -Git clone, fetch, pull and push
